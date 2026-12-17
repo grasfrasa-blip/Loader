@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://www.pvmobf.web.id/api/v1/loader/l/kinon-hub"))()
+loadstring(game:HttpGet("https://api.obscuravm.com/scripts/8012811942061488370"))()
