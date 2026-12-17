@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://api.obscuravm.com/scripts/8012811942061488370"))()
+loadstring(game:HttpGet("https://flowauth.net/v1/loaders/69ab8371c398e10508a47d98fca6cbc6.lua"))()
